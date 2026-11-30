@@ -7,7 +7,7 @@ directory and is fetched with `curl` from this repository.
 
 | Directory | What it installed | Status |
 |---|---|---|
-| [`rath-deploy/`](./rath-deploy/README.md) | The SIDHEN local stack on macOS: clones the private `rath-deploy` repository and the service repositories it needs into `~/rath-deploy`, and adds the `rath` command | **Retired (2026-10-19).** A SIDHEN device now runs its services through cairn-shell; do not use this installer for new machines. Kept for history. |
+| [`rath-deploy/`](./rath-deploy/README.md) | The SIDHEN local stack on macOS: clones the private `rath-deploy` repository and the service repositories it needs into `~/rath-deploy`, and adds the `rath` command | **Retired (2026-10-19).** A SIDHEN device now runs its services through cairn-frame; do not use this installer for new machines. Kept for history. |
 
 There is no installer here that is in current use.
 
